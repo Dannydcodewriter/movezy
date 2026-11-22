@@ -13,6 +13,7 @@ const navItems = [
 	{ label: "How It Works", href: "/#how-it-works" },
 	{ label: "About", href: "/about" },
 	{ label: "Reviews", href: "/reviews" },
+	{ label: "Locations", href: "/locations" },
 	// { label: "Blog", href: "/blog" },
 ];
 
@@ -20,7 +21,7 @@ const navItems = [
 // the seamless infinite loop (copy A scrolls off, copy B takes its place)
 const tickerItems = [
 	"🇨🇦 Serving All Major Canadian Cities",
-	"⭐ 4.9/5 Rating from 2,400+ Verified Customers",
+	"⭐ 4.9/5 Rating from 100+ Verified Reviews",
 	"🛡️ Background-Checked Movers & Cleaners",
 	"✨ Move-In / Move-Out Cleaning Available",
 	"🚛 Book Your Move + Clean Together",
@@ -138,7 +139,8 @@ export default function Navbar() {
               2. The navbar automatically switches between them:
                     • logo-light.png shows when navbar is transparent (over the hero)
                     • logo-dark.png  shows when navbar turns white (after scrolling)
-              3. Logo shows at 44px tall on phones, 56px on larger screens. Width auto-scales.
+              3. Logo is 40px tall on phones / 48px on larger screens, shrinking to
+                 36px / 44px once the navbar turns white. Width auto-scales.
               4. If you only have one logo file, set both src attributes to the same file.
               ─────────────────────────────────────────────────────────────
             */}
@@ -147,7 +149,10 @@ export default function Navbar() {
 								scrolled ? "/images/logo-dark.png" : "/images/logo-light.png"
 							}
 							alt="MOVEZY"
-							className="h-11 sm:h-14 w-auto object-contain transition-all duration-300"
+							className={cn(
+								"w-auto object-contain transition-all duration-300",
+								scrolled ? "h-9 sm:h-11" : "h-10 sm:h-12",
+							)}
 						/>
 					</motion.div>
 				</Link>
@@ -162,7 +167,7 @@ export default function Navbar() {
 							<Link
 								href={item.href}
 								className={cn(
-									"relative isolate px-4 py-2 rounded-lg font-body font-semibold text-[0.82rem] uppercase tracking-wide transition-colors group",
+									"relative isolate px-3 xl:px-4 py-2 rounded-lg font-body font-semibold text-[0.82rem] uppercase tracking-wide whitespace-nowrap transition-colors group",
 									scrolled
 										? isActive(item.href)
 											? "text-amber-brand"
@@ -201,7 +206,7 @@ export default function Navbar() {
 					<a
 						href="tel:+16476977140"
 						className={cn(
-							"flex items-center gap-2 font-body font-semibold text-sm transition-colors",
+							"hidden xl:flex items-center gap-2 font-body font-semibold text-sm whitespace-nowrap transition-colors",
 							scrolled ? "text-navy-600" : "text-white/80 hover:text-white",
 						)}
 					>
@@ -212,7 +217,7 @@ export default function Navbar() {
 						<motion.button
 							whileHover={{ scale: 1.03, y: -1 }}
 							whileTap={{ scale: 0.97 }}
-							className="bg-amber-brand text-navy-800 font-body font-bold text-sm px-5 py-2.5 rounded-xl transition-shadow hover:shadow-glow-amber"
+							className="bg-amber-brand text-navy-800 font-body font-bold text-sm px-5 py-2.5 rounded-xl whitespace-nowrap transition-shadow hover:shadow-glow-amber"
 						>
 							Free Quote
 						</motion.button>

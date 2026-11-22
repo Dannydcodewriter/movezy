@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { Phone, Mail, MapPin, Shield, Lock, Award, Flag } from "lucide-react";
+import { Phone, Mail, MapPin, Shield, Flag } from "lucide-react";
+import { locations } from "@/lib/locations";
 
 const footerLinks = {
 	pages: [
@@ -11,42 +12,30 @@ const footerLinks = {
 		{ label: "How It Works", href: "/#how-it-works" },
 		{ label: "About Us", href: "/about" },
 		{ label: "Reviews", href: "/reviews" },
+		{ label: "Locations", href: "/locations" },
 		// { label: "Blog", href: "/blog" },
 		{ label: "Get a Quote", href: "/get-a-quote" },
 	],
 	moving: [
-		{ label: "Residential Moving", href: "/services#residential" },
-		{ label: "Commercial Moving", href: "/services#commercial" },
-		{ label: "Long-Distance", href: "/services#long-distance" },
-		{ label: "Packing & Unpacking", href: "/services#packing" },
-		{ label: "Storage Solutions", href: "/services#storage" },
-		{ label: "Specialty Items", href: "/services#specialty" },
+		{ label: "Residential Moving", href: "/services/residential-moving" },
+		{ label: "Commercial Moving", href: "/services/commercial-moving" },
+		{ label: "Long-Distance", href: "/services/long-distance-moving" },
+		{ label: "Packing & Unpacking", href: "/services/packing-services" },
+		{ label: "Storage Solutions", href: "/services/storage" },
+		{ label: "Specialty Items", href: "/services/piano-specialty-moving" },
 	],
 	cleaning: [
-		{ label: "Move-In / Move-Out", href: "/services#move-in-out" },
-		{ label: "Deep Cleaning", href: "/services#deep-cleaning" },
-		{ label: "Regular Home Cleaning", href: "/services#home-cleaning" },
-		{ label: "Office Cleaning", href: "/services#office-cleaning" },
-		{ label: "Post-Renovation", href: "/services#post-construction" },
-		{ label: "Carpet & Upholstery", href: "/services#carpet-upholstery" },
-	],
-	cities: [
-		"Toronto",
-		"Vancouver",
-		"Montreal",
-		"Calgary",
-		"Ottawa",
-		"Edmonton",
-		"Winnipeg",
-		"Halifax",
-		"Victoria",
-		"+ More",
+		{ label: "Move-In / Move-Out", href: "/services/move-out-cleaning" },
+		{ label: "Deep Cleaning", href: "/services/deep-cleaning" },
+		{ label: "Regular Home Cleaning", href: "/services/house-cleaning" },
+		{ label: "Office Cleaning", href: "/services/office-cleaning" },
+		{ label: "Post-Renovation", href: "/services/post-renovation-cleaning" },
+		{ label: "Carpet & Upholstery", href: "/services/carpet-upholstery-cleaning" },
 	],
 };
 
 const trustBadges = [
-	{ icon: Shield, label: "STRIPE Protected", sub: "Safe Payment" },
-	{ icon: Lock, label: "PIPEDA Compliant", sub: "Data protected" },
+	{ icon: Shield, label: "Background-Checked", sub: "Trained movers & cleaners" },
 	{ icon: Flag, label: "Canadian Company", sub: "Proudly Canadian" },
 ];
 
@@ -65,7 +54,7 @@ export default function Footer() {
 							300+ Canadians trust MOVEZY. Get your free quote in 3 minutes.
 						</p>
 						<div className="flex flex-wrap gap-4 mt-4">
-							{["No commitment", "2-hr response", "All movers vetted"].map(
+							{["No commitment", "30-min response", "In-house crews"].map(
 								(t) => (
 									<span
 										key={t}
@@ -228,14 +217,21 @@ export default function Footer() {
 					<span className="font-body font-bold text-[0.72rem] text-white uppercase tracking-widest mr-2">
 						Serving
 					</span>
-					{footerLinks.cities.map((c) => (
-						<span
-							key={c}
-							className="text-sm font-light text-white/40 hover:text-amber-brand transition-colors cursor-default"
+					{locations.map((l) => (
+						<Link
+							key={l.slug}
+							href={`/locations/${l.slug}`}
+							className="text-sm font-light text-white/50 hover:text-amber-brand transition-colors"
 						>
-							{c}
-						</span>
+							{l.city}
+						</Link>
 					))}
+					<Link
+						href="/locations"
+						className="text-sm font-light text-white/50 hover:text-amber-brand transition-colors"
+					>
+						+ More
+					</Link>
 				</div>
 
 				{/* Bottom bar */}
@@ -247,7 +243,6 @@ export default function Footer() {
 						{[
 							"Privacy Policy",
 							"Terms of Service",
-							"PIPEDA Compliance",
 							"Sitemap",
 						].map((l) => (
 							<Link

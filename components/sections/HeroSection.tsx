@@ -267,6 +267,7 @@ export default function HeroSection() {
 					className="font-display font-black text-center text-white leading-[1.02] tracking-tight max-w-5xl mb-7"
 					style={{ fontSize: "clamp(2.8rem, 7.5vw, 6rem)" }}
 				>
+					<span className="sr-only">MOVEZY movers and cleaners in Canada: </span>
 					<MaskReveal delay={0.1}>We Move It.</MaskReveal>
 					<MaskReveal delay={0.25}>
 						<span className="text-gradient-mint">We Clean It.</span>
@@ -292,7 +293,7 @@ export default function HeroSection() {
 					transition={{ duration: 0.7, delay: 0.6, ease: EASE }}
 					className="font-body text-white/60 text-center text-lg font-light leading-relaxed max-w-2xl mb-10"
 				>
-					Canada&apos;s in-house team of trained, insured movers{" "}
+					Canada&apos;s in-house team of trained movers{" "}
 					<span className="text-white/90">and</span> professional cleaners.
 					Book your move, your clean, or both, with one upfront quote and zero
 					hidden fees.
@@ -433,7 +434,7 @@ export default function HeroSection() {
 					</Link>
 
 					<p className="text-white/35 text-[0.72rem] text-center font-mono">
-						No commitment · 100% free · PIPEDA compliant
+						No commitment · 100% free · No hidden fees
 					</p>
 				</motion.div>
 

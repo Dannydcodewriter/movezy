@@ -11,6 +11,7 @@ import {
 	type ServiceItem,
 } from "@/lib/services";
 import { Eyebrow, TiltCard, WordReveal } from "@/components/ui/motion";
+import { serviceSeo } from "@/lib/service-seo";
 
 const tabs: { id: ServiceCategory; label: string; emoji: string }[] = [
 	{ id: "moving", label: "Moving", emoji: "🚛" },
@@ -198,7 +199,10 @@ export default function ServicesSection() {
 								}}
 							>
 								<TiltCard className="group h-full rounded-3xl bg-white shadow-card hover:shadow-card-hover transition-shadow duration-300 overflow-hidden border border-slate-100">
-									<Link href={`/services#${s.id}`} className="flex flex-col h-full">
+									<Link
+										href={serviceSeo[s.id] ? `/services/${serviceSeo[s.id].slug}` : `/services#${s.id}`}
+										className="flex flex-col h-full"
+									>
 										<div className="relative">
 											<ServiceMedia service={s} />
 											<div className="absolute bottom-3 right-4">

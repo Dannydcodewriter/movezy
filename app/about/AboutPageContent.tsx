@@ -41,7 +41,7 @@ const values = [
 	{
 		num: "01",
 		title: "Trust is Everything",
-		desc: "Every mover and cleaner on our crew is trained, insured and background-checked. You should never have to guess who's coming to your door.",
+		desc: "Every mover and cleaner on our crew is trained and background-checked. You should never have to guess who's coming to your door.",
 	},
 	{
 		num: "02",
@@ -51,7 +51,7 @@ const values = [
 	{
 		num: "03",
 		title: "Customer Protection First",
-		desc: "Every move is fully insured, and the job isn't done until you're satisfied. You're always in control.",
+		desc: "Every job is handled with care, and it isn't done until you're satisfied. You're always in control.",
 	},
 	{
 		num: "04",
@@ -187,7 +187,7 @@ export default function AboutPageContent() {
 									"Move + clean in one booking",
 									"Transparent pricing, no surprises",
 									"English & French support, including Quebec",
-									"24/7 customer support",
+									"7-day customer support",
 								].map((t) => (
 									<div key={t} className="flex items-start gap-3">
 										<Check

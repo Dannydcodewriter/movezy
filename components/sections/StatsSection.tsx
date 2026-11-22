@@ -9,15 +9,15 @@ const stats = [
 	{
 		target: 300,
 		suffix: "+",
-		label: "Moves Completed",
-		sub: "Across Canada",
+		label: "Jobs Completed",
+		sub: "Moves & cleans across Canada",
 		icon: "🏠",
 	},
 	{
 		target: 30,
 		suffix: "+",
-		label: "Vetted Movers",
-		sub: "Professional & Reliable",
+		label: "In-House Crew",
+		sub: "Trained movers & cleaners",
 		icon: "🛡️",
 	},
 	{

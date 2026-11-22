@@ -1,11 +1,13 @@
 import type { Metadata } from 'next'
+import { pageMeta } from "@/lib/seo";
 import { Suspense } from 'react'
 import QuotePageContent from './QuotePageContent'
 
-export const metadata: Metadata = {
-  title: 'Get a Free Moving or Cleaning Quote',
-  description: 'Get a free, upfront quote for moving, cleaning, or both from our trained, insured Canadian team. Transparent pricing, no commitment.',
-}
+export const metadata: Metadata = pageMeta({
+  title: 'Get a Free Moving or Cleaning Quote in 30 Minutes',
+  description: 'Get a free, upfront quote for moving, cleaning, or both from our trained Canadian team. 3-minute form, reply in about 30 minutes, no commitment.',
+  path: '/get-a-quote',
+})
 
 export default function GetAQuotePage() {
   return (

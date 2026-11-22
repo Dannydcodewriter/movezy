@@ -42,7 +42,7 @@ export default function BlogPageContent() {
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }}
             className="font-body text-white/60 text-lg font-light max-w-xl mx-auto">
-            Expert tips, city guides, and money-saving advice from the Canadian moving experts.
+            Expert tips, city guides, and money-saving advice from Canada&apos;s moving and cleaning team.
           </motion.p>
           <nav className="font-body text-sm text-white/40 mt-6">
             <Link href="/" className="hover:text-amber-brand transition-colors">Home</Link>

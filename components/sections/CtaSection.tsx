@@ -56,7 +56,7 @@ export default function CtaSection() {
 						<div className="flex flex-wrap gap-5 mt-6 justify-center lg:justify-start">
 							{[
 								"No commitment required",
-								"Insured movers & cleaners",
+								"Trained movers & cleaners",
 								"Zero hidden fees",
 							].map((t) => (
 								<span
