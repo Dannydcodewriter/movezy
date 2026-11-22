@@ -15,8 +15,8 @@ import {
 const features = [
 	{
 		icon: Shield,
-		title: "Rigorous Vetting",
-		desc: "Every mover and cleaner on our team is background-checked, trained and insured, so you know exactly who is in your home.",
+		title: "Background-Checked Team",
+		desc: "Every mover and cleaner on our team is background-checked and trained, so you know exactly who is in your home.",
 		color: "from-sky-brand/20 to-sky-brand/5",
 		iconBg: "bg-sky-brand/15 text-sky-brand",
 		num: "01",

@@ -128,7 +128,6 @@ export const movingServices: ServiceItem[] = [
 			"Digital inventory management",
 			"Anytime access to belongings",
 			"Short & long-term options",
-			"Full insurance coverage",
 			"Free pickup & delivery",
 		],
 	},

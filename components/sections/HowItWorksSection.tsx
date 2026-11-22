@@ -26,20 +26,20 @@ const steps = [
 	{
 		num: "03",
 		title: "Confirm Your Booking",
-		desc: "Review your quote, ask any questions, and confirm your booking. Read verified reviews from past MOVEZY customers.",
+		desc: "Review your itemized quote, ask our team anything, and lock in your date. Your move, your clean, or both, all in one booking.",
 		icon: "⚖️",
 		detail:
-			"Your MOVEZY profile includes full pricing breakdown, insurance details, and authentic reviews from real past customers. You have everything needed to book with total confidence.",
-		tags: ["Verified reviews", "Full pricing breakdown", "Book in seconds"],
+			"Your quote spells out exactly what is included, from crew size and truck to every room we clean. One company, one booking, no one else to coordinate.",
+		tags: ["Itemized pricing", "One booking", "No hidden fees"],
 	},
 	{
 		num: "04",
 		title: "We Show Up & Get It Done",
-		desc: "Secure your booking with a small deposit via Stripe. Our movers and cleaners arrive on time, handle everything professionally, and your remaining balance is only released when the job is done.",
+		desc: "Secure your date with a small deposit. Our own movers and cleaners arrive on time, do the job properly, and you pay the balance only once the work is done.",
 		icon: "✅",
 		detail:
-			"Your money is protected from the moment you book. Payment is only released to our team after you confirm a successful, damage-free move or a spotless clean. Not done to your satisfaction, no charge.",
-		tags: ["Stripe secured", "Full insurance", "Satisfaction guarantee"],
+			"No subcontractors and no strangers. The crew that shows up works for MOVEZY, and you settle the balance only after you have checked the move or the clean. Not done to your satisfaction, no charge.",
+		tags: ["Secure payments", "Pay after the job", "Satisfaction guarantee"],
 	},
 ];
 

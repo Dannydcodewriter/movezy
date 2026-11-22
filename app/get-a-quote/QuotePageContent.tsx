@@ -290,10 +290,10 @@ export default function QuotePageContent() {
 	const stepLabels = ["Your Service", "Details", "Contact"];
 
 	const benefits = [
-		"🛡️ Insured, background-checked movers & cleaners",
+		"🛡️ Background-checked movers & cleaners",
 		"⚡ Your quote within 30 minutes",
 		"💲 Binding, transparent pricing — no surprises",
-		"🔒 Small Stripe deposit — balance due after the job",
+		"🔒 Small deposit — balance due after the job",
 		"🏡 Book moving and cleaning together",
 		"📞 Live support 7 days a week",
 	];
@@ -325,7 +325,7 @@ export default function QuotePageContent() {
 							in 3 Minutes.
 						</h1>
 						<p className="font-body text-white/60 text-base font-light leading-relaxed mb-8 max-w-md">
-							Moving, cleaning, or both? Tell us what you need and our team of trained, insured movers and cleaners will send you an upfront quote — real prices, verified reviews, and zero hidden fees.
+							Moving, cleaning, or both? Tell us what you need and our team of trained movers and cleaners will send you an upfront quote — real prices, verified reviews, and zero hidden fees.
 						</p>
 						<div className="flex flex-col gap-3 mb-10">
 							{benefits.map((b) => (
@@ -339,8 +339,8 @@ export default function QuotePageContent() {
 						</div>
 						<div className="grid grid-cols-3 gap-4">
 							{[
-								["300+", "Moves Done"],
-								["30+", "Vetted Movers"],
+								["300+", "Jobs Done"],
+								["30+", "In-House Crew"],
 								["4.9★", "Google Rating"],
 							].map(([n, l]) => (
 								<div
@@ -372,12 +372,11 @@ export default function QuotePageContent() {
 							<p className="font-body text-white/55 text-sm">
 								No commitment · Free · Under 3 minutes
 							</p>
-							<div className="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-4">
+							<div className="grid grid-cols-2 sm:grid-cols-3 gap-2 mt-4">
 								{[
 									"Response in 30 min",
 									"100% Canadian",
 									"Zero hidden fees",
-									"Stripe secured",
 								].map((f) => (
 									<div
 										key={f}
@@ -467,7 +466,7 @@ export default function QuotePageContent() {
 											{[
 												"Quote within 30 min",
 												"No commitment needed",
-												"Insured, vetted crews",
+												"Our own trained crews",
 												"Full price transparency",
 											].map((f) => (
 												<div
@@ -1020,7 +1019,7 @@ export default function QuotePageContent() {
 											<Link href="#" className="text-sky-brand hover:underline">
 												Terms of Service
 											</Link>
-											. Your info is PIPEDA-protected and never sold.
+											. Your info is private and never sold.
 										</p>
 										<div className="flex justify-between mt-8">
 											<button
@@ -1054,25 +1053,6 @@ export default function QuotePageContent() {
 								)}
 							</>
 						</div>
-
-						{/* Trust strip */}
-						{!done && (
-							<div className="border-t border-slate-100 bg-slate-50 px-8 py-4 grid grid-cols-2 sm:grid-cols-4 gap-3 rounded-b-4xl">
-								{[
-									["🛡️", "WSIB Verified"],
-									["🔒", "PIPEDA Safe"],
-									["💳", "Stripe Secured"],
-									["🇨🇦", "Canadian Co."],
-								].map(([ico, lbl]) => (
-									<div
-										key={lbl}
-										className="flex items-center gap-2 font-body text-xs font-semibold text-slate-500"
-									>
-										<span>{ico}</span> {lbl}
-									</div>
-								))}
-							</div>
-						)}
 					</motion.div>
 				</div>
 			</div>

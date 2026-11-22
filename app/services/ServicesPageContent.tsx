@@ -12,6 +12,7 @@ import {
 	type ServiceItem,
 } from "@/lib/services";
 import { Eyebrow, MaskReveal, TiltCard } from "@/components/ui/motion";
+import { serviceSeo } from "@/lib/service-seo";
 
 // Service photos live in /public/images/services/ and are set via the
 // `image` field in lib/services.ts.
@@ -130,6 +131,14 @@ function ServiceRow({ s, i }: { s: ServiceItem; i: number }) {
 						Get a Free Quote <ArrowRight size={16} />
 					</motion.span>
 				</Link>
+				{serviceSeo[s.id] && (
+					<Link
+						href={`/services/${serviceSeo[s.id].slug}`}
+						className="ml-5 inline-flex items-center gap-1.5 font-body font-semibold text-sm text-sky-brand hover:gap-2.5 transition-all"
+					>
+						Learn more <ArrowRight size={14} />
+					</Link>
+				)}
 			</div>
 		</div>
 	);
@@ -323,7 +332,7 @@ export default function ServicesPageContent() {
 						eyebrow="Moving Services"
 						title="Every Move,"
 						accent="Handled."
-						desc="From a studio across town to an office across provinces, our trained, insured movers take care of every box and every detail."
+						desc="From a studio across town to an office across provinces, our trained movers take care of every box and every detail."
 						tone="amber"
 					/>
 					<div className="flex flex-col gap-28">
