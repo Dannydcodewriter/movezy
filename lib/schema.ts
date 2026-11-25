@@ -1,6 +1,6 @@
 // Structured data (schema.org JSON-LD). Google reads this to understand
 // what MOVEZY is, what it offers and where.
-import { BUSINESS, SITE_URL, absoluteUrl } from "./site";
+import { BUSINESS, SITE_URL, absoluteUrl, socialLinks } from "./site";
 import { locations } from "./locations";
 
 export const BUSINESS_ID = `${SITE_URL}/#business`;
@@ -36,7 +36,7 @@ export function businessSchema() {
 			areaServed: "CA",
 			availableLanguage: ["English", "French"],
 		},
-		...(BUSINESS.sameAs.length ? { sameAs: BUSINESS.sameAs } : {}),
+		...(socialLinks.length ? { sameAs: socialLinks.map((s) => s.url) } : {}),
 	};
 }
 

@@ -1012,11 +1012,11 @@ export default function QuotePageContent() {
 
 										<p className="font-body text-xs text-slate-400 mt-3 leading-relaxed">
 											By submitting, you agree to our{" "}
-											<Link href="#" className="text-sky-brand hover:underline">
+											<Link href="/privacy-policy" target="_blank" className="text-sky-brand hover:underline">
 												Privacy Policy
 											</Link>{" "}
 											and{" "}
-											<Link href="#" className="text-sky-brand hover:underline">
+											<Link href="/terms-of-service" target="_blank" className="text-sky-brand hover:underline">
 												Terms of Service
 											</Link>
 											. Your info is private and never sold.

@@ -24,5 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		...locations.map((l) => page(`/locations/${l.slug}`, 0.8)),
 		page("/about", 0.5),
 		page("/reviews", 0.6),
+		page("/site-map", 0.3, "yearly"),
+		page("/privacy-policy", 0.2, "yearly"),
+		page("/terms-of-service", 0.2, "yearly"),
 	];
 }

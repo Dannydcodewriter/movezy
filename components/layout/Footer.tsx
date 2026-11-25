@@ -4,6 +4,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { Phone, Mail, MapPin, Shield, Flag } from "lucide-react";
 import { locations } from "@/lib/locations";
+import { socialLinks } from "@/lib/site";
 
 const footerLinks = {
 	pages: [
@@ -113,11 +114,15 @@ export default function Footer() {
 								Canada-wide service
 							</span>
 						</div>
+						{socialLinks.length > 0 && (
 						<div className="flex gap-2">
-							{["f", "𝕏", "in", "▶"].map((s) => (
+							{socialLinks.map((s) => (
 								<motion.a
-									key={s}
-									href="#"
+									key={s.key}
+									href={s.url}
+									target="_blank"
+									rel="noopener noreferrer"
+									aria-label={`MOVEZY on ${s.key}`}
 									whileHover={{
 										y: -2,
 										backgroundColor: "rgba(232,160,32,1)",
@@ -125,10 +130,11 @@ export default function Footer() {
 									}}
 									className="w-9 h-9 rounded-xl bg-white/6 flex items-center justify-center text-xs text-white/60 transition-colors border border-white/5"
 								>
-									{s}
+									{s.label}
 								</motion.a>
 							))}
 						</div>
+						)}
 					</div>
 
 					{/* Pages */}
@@ -241,16 +247,16 @@ export default function Footer() {
 					</span>
 					<div className="flex gap-5">
 						{[
-							"Privacy Policy",
-							"Terms of Service",
-							"Sitemap",
+							{ label: "Privacy Policy", href: "/privacy-policy" },
+							{ label: "Terms of Service", href: "/terms-of-service" },
+							{ label: "Sitemap", href: "/site-map" },
 						].map((l) => (
 							<Link
-								key={l}
-								href="#"
+								key={l.href}
+								href={l.href}
 								className="hover:text-amber-brand transition-colors"
 							>
-								{l}
+								{l.label}
 							</Link>
 						))}
 					</div>
